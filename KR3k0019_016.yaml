@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3k0019/krp/v1/juan/16
+seq: 16
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR3k0019_WYG_016-1a, image: WYG0922/WYG0922-0640a.png}
+body:
+  text: 帝王經世圖譜卷十六宋唐仲友撰春秋年表四帝王經世圖譜卷十六
+  hash: sha256:df0f8bc00c0de0c794a81e2bb90c791ccd019b18dcc6bd0d81e2ac4454833fa4
+metadata:
+  title: 帝王經世圖譜
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 23:30:02.970017'
+  juan_title: 卷十六
+  source:
+    repository: kanripo
+    path: KR3k0019/KR3k0019_016.txt
+hash: sha256:ea73ff2fc6aa440fccd9898460434288e61143d767a78b9022c2a2917dd6b629

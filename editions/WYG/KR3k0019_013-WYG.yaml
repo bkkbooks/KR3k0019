@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3k0019/WYG/v1/juan/13
+seq: 13
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR3k0019_WYG_013-1a, image: WYG0922/WYG0922-0612a.png}
+body:
+  text: 帝王經世圗譜卷十三宋唐仲友撰春秋年表一帝王經世圖譜卷十三
+  hash: sha256:5534173e63e6a00410efea6b6df4643c87fb8ba7abf4e1bd56ea3c25c00d1181
+metadata:
+  title: 帝王經世圖譜
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 23:30:02.970017'
+  juan_title: 卷十三
+  source:
+    repository: kanripo
+    path: KR3k0019/KR3k0019_013.txt
+hash: sha256:711dcd6053d2db05598ef1d84522b693f688ecd4bed8676fefa9a1c659be0b12

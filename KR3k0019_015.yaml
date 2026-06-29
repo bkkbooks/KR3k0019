@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3k0019/krp/v1/juan/15
+seq: 15
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR3k0019_WYG_015-1a, image: WYG0922/WYG0922-0631c.png}
+body:
+  text: 帝王經世圖譜卷十五宋唐仲友撰春秋年表三帝王經世圖譜卷十五
+  hash: sha256:461f5d4fff16a329ec4e5b20625bb28d2d84975d35e86e83b04dda95b996e8cf
+metadata:
+  title: 帝王經世圖譜
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 23:30:02.970017'
+  juan_title: 卷十五
+  source:
+    repository: kanripo
+    path: KR3k0019/KR3k0019_015.txt
+hash: sha256:476b119d3ad30e77823887e23b4c17577d529e34bf7d51d02d1184fdaa88d724
