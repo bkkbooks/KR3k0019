@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR3k0019_WYG_016-1a, image: WYG0922/WYG0922-0640a.png}
 body:
-  text: 帝王經世圖譜卷十六宋唐仲友撰春秋年表四帝王經世圖譜卷十六
-  hash: sha256:df0f8bc00c0de0c794a81e2bb90c791ccd019b18dcc6bd0d81e2ac4454833fa4
+  text: 帝王經世圖譜巻十六宋唐仲友撰春秋年表四帝王經世圖譜卷十六
+  hash: sha256:a7e1cc590d08a8d8e0521429907231c71dba9d0422eac0b7ffc9eb6161f4909c
 metadata:
   title: 帝王經世圖譜
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR3k0019/KR3k0019_016.txt
-hash: sha256:ea73ff2fc6aa440fccd9898460434288e61143d767a78b9022c2a2917dd6b629
+hash: sha256:146d71af8f86b53cfd968747696b2b3be17fc1f614c8c537cbbcbb84593045e2
