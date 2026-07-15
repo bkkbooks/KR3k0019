@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR3k0019_WYG_015-1a, image: WYG0922/WYG0922-0631c.png}
 body:
-  text: 帝王經世圖譜巻十五宋唐仲友撰春秋年表三帝王經世圖譜巻十五
-  hash: sha256:ea86044f6dd622565238cf49acac61ea7337d92b150d89ce09626bb7dfc31427
+  text: 帝王經世圖譜卷十五宋唐仲友撰春秋年表三帝王經世圖譜卷十五
+  hash: sha256:461f5d4fff16a329ec4e5b20625bb28d2d84975d35e86e83b04dda95b996e8cf
 metadata:
   title: 帝王經世圖譜
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR3k0019/KR3k0019_015.txt
-hash: sha256:f861149ad8f5b3a74d937b45d5a88a2a6ce479e6fb4a19f653a5ead858e3c9cb
+hash: sha256:476b119d3ad30e77823887e23b4c17577d529e34bf7d51d02d1184fdaa88d724
